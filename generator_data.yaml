@@ -12,6 +12,9 @@ schedule:
         sun: LIKELY
 
 current:
+    Phantom Blade Zero:
+        reason: ADHOC
+        sid: 4115450
     Grand Theft Auto VI:
         reason: ADHOC
 
@@ -374,7 +377,6 @@ past_games:
         pt: https://peertube.nodja.com/w/p/6nYrwuY1k3L5tFk2jLEAwg?playlistPosition=1
         unofficial_vod: true
     Summer Game Fest 2025:
-        sid: 2131680
         reason: PLANNED
         img: summer_game.png
         logo: summer_game_logo.png
